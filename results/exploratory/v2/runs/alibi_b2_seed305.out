@@ -1,0 +1,138 @@
+step    250 loss 4.5968 dmax  19 A8 0.03 A32 0.01 A128 0.02 0.096s/step
+step    500 loss 4.1983 dmax  22 A8 0.02 A32 0.01 A128 0.01 0.094s/step
+step    750 loss 3.8495 dmax  25 A8 0.85 A32 0.44 A128 0.03 0.091s/step
+step   1000 loss 2.0416 dmax  28 A8 0.85 A32 0.45 A128 0.03 0.091s/step
+step   1250 loss 1.4955 dmax  32 A8 0.87 A32 0.50 A128 0.02 0.092s/step
+step   1500 loss 1.4481 dmax  35 A8 0.84 A32 0.43 A128 0.02 0.092s/step
+step   1750 loss 1.4616 dmax  38 A8 0.84 A32 0.46 A128 0.03 0.091s/step
+step   2000 loss 1.5127 dmax  41 A8 0.86 A32 0.46 A128 0.04 0.092s/step
+step   2250 loss 1.5271 dmax  44 A8 0.81 A32 0.48 A128 0.03 0.091s/step
+step   2500 loss 1.5818 dmax  47 A8 0.82 A32 0.48 A128 0.04 0.092s/step
+step   2750 loss 1.5740 dmax  50 A8 0.76 A32 0.47 A128 0.05 0.091s/step
+step   3000 loss 1.6224 dmax  53 A8 0.79 A32 0.45 A128 0.04 0.091s/step
+step   3250 loss 1.6372 dmax  56 A8 0.75 A32 0.48 A128 0.05 0.091s/step
+step   3500 loss 1.6648 dmax  60 A8 0.76 A32 0.46 A128 0.04 0.092s/step
+step   3750 loss 1.6932 dmax  63 A8 0.76 A32 0.49 A128 0.04 0.091s/step
+step   4000 loss 1.7201 dmax  66 A8 0.73 A32 0.48 A128 0.04 0.091s/step
+step   4250 loss 1.7489 dmax  69 A8 0.75 A32 0.46 A128 0.04 0.091s/step
+step   4500 loss 1.7567 dmax  72 A8 0.71 A32 0.46 A128 0.05 0.092s/step
+step   4750 loss 1.7829 dmax  75 A8 0.67 A32 0.49 A128 0.04 0.091s/step
+step   5000 loss 1.8116 dmax  78 A8 0.71 A32 0.46 A128 0.05 0.091s/step
+step   5250 loss 1.8281 dmax  81 A8 0.68 A32 0.47 A128 0.05 0.091s/step
+step   5500 loss 1.8606 dmax  84 A8 0.69 A32 0.47 A128 0.05 0.091s/step
+step   5750 loss 1.8582 dmax  88 A8 0.67 A32 0.48 A128 0.04 0.091s/step
+step   6000 loss 1.8972 dmax  91 A8 0.66 A32 0.47 A128 0.04 0.092s/step
+step   6250 loss 1.9124 dmax  94 A8 0.60 A32 0.50 A128 0.05 0.091s/step
+step   6500 loss 1.9449 dmax  97 A8 0.66 A32 0.44 A128 0.04 0.091s/step
+step   6750 loss 1.9333 dmax 100 A8 0.61 A32 0.41 A128 0.06 0.091s/step
+step   7000 loss 1.9485 dmax 103 A8 0.61 A32 0.45 A128 0.06 0.092s/step
+step   7250 loss 1.9663 dmax 106 A8 0.63 A32 0.42 A128 0.05 0.091s/step
+step   7500 loss 1.9492 dmax 109 A8 0.62 A32 0.45 A128 0.05 0.091s/step
+step   7750 loss 2.0067 dmax 112 A8 0.59 A32 0.46 A128 0.07 0.091s/step
+step   8000 loss 2.0024 dmax 116 A8 0.56 A32 0.43 A128 0.06 0.092s/step
+step   8250 loss 2.0345 dmax 119 A8 0.55 A32 0.40 A128 0.07 0.092s/step
+step   8500 loss 2.0405 dmax 122 A8 0.54 A32 0.45 A128 0.09 0.091s/step
+step   8750 loss 2.0115 dmax 125 A8 0.50 A32 0.40 A128 0.09 0.091s/step
+step   9000 loss 2.0551 dmax 128 A8 0.47 A32 0.39 A128 0.09 0.091s/step
+step   9250 loss 2.0378 dmax 128 A8 0.50 A32 0.39 A128 0.07 0.091s/step
+step   9500 loss 2.0550 dmax 128 A8 0.54 A32 0.41 A128 0.07 0.091s/step
+step   9750 loss 2.0252 dmax 128 A8 0.51 A32 0.38 A128 0.08 0.091s/step
+step  10000 loss 2.0311 dmax 128 A8 0.50 A32 0.38 A128 0.07 0.091s/step
+step  10250 loss 2.0307 dmax 128 A8 0.51 A32 0.42 A128 0.09 0.092s/step
+step  10500 loss 2.0180 dmax 128 A8 0.52 A32 0.42 A128 0.08 0.091s/step
+step  10750 loss 1.9861 dmax 128 A8 0.49 A32 0.38 A128 0.09 0.091s/step
+step  11000 loss 1.9954 dmax 128 A8 0.46 A32 0.37 A128 0.08 0.091s/step
+step  11250 loss 1.9942 dmax 128 A8 0.50 A32 0.38 A128 0.07 0.091s/step
+step  11500 loss 1.9983 dmax 128 A8 0.52 A32 0.40 A128 0.08 0.092s/step
+step  11750 loss 1.9877 dmax 128 A8 0.50 A32 0.37 A128 0.07 0.092s/step
+step  12000 loss 1.9920 dmax 128 A8 0.55 A32 0.39 A128 0.09 0.091s/step
+step  12250 loss 1.9720 dmax 128 A8 0.58 A32 0.37 A128 0.09 0.091s/step
+step  12500 loss 1.9976 dmax 128 A8 0.53 A32 0.40 A128 0.09 0.091s/step
+step  12750 loss 1.9582 dmax 128 A8 0.50 A32 0.38 A128 0.09 0.091s/step
+step  13000 loss 1.9770 dmax 128 A8 0.50 A32 0.40 A128 0.09 0.091s/step
+step  13250 loss 1.9450 dmax 128 A8 0.51 A32 0.41 A128 0.08 0.091s/step
+step  13500 loss 1.9413 dmax 128 A8 0.44 A32 0.42 A128 0.08 0.091s/step
+step  13750 loss 1.9455 dmax 128 A8 0.53 A32 0.44 A128 0.07 0.091s/step
+step  14000 loss 1.9717 dmax 128 A8 0.52 A32 0.39 A128 0.08 0.091s/step
+step  14250 loss 1.9316 dmax 128 A8 0.51 A32 0.45 A128 0.08 0.091s/step
+step  14500 loss 1.9332 dmax 128 A8 0.55 A32 0.40 A128 0.07 0.091s/step
+step  14750 loss 1.9391 dmax 128 A8 0.46 A32 0.37 A128 0.10 0.091s/step
+step  15000 loss 1.9322 dmax 128 A8 0.50 A32 0.38 A128 0.10 0.092s/step
+step  15250 loss 1.9349 dmax 128 A8 0.54 A32 0.36 A128 0.07 0.091s/step
+step  15500 loss 1.9265 dmax 128 A8 0.51 A32 0.42 A128 0.07 0.091s/step
+step  15750 loss 1.9232 dmax 128 A8 0.48 A32 0.41 A128 0.11 0.091s/step
+step  16000 loss 1.9037 dmax 128 A8 0.47 A32 0.41 A128 0.06 0.091s/step
+step  16250 loss 1.9321 dmax 128 A8 0.55 A32 0.40 A128 0.05 0.091s/step
+step  16500 loss 1.9070 dmax 128 A8 0.52 A32 0.41 A128 0.10 0.092s/step
+step  16750 loss 1.9105 dmax 128 A8 0.52 A32 0.39 A128 0.09 0.091s/step
+step  17000 loss 1.9235 dmax 128 A8 0.53 A32 0.37 A128 0.07 0.091s/step
+step  17250 loss 1.9010 dmax 128 A8 0.51 A32 0.43 A128 0.07 0.091s/step
+step  17500 loss 1.9105 dmax 128 A8 0.53 A32 0.34 A128 0.07 0.091s/step
+step  17750 loss 1.9077 dmax 128 A8 0.46 A32 0.39 A128 0.07 0.091s/step
+step  18000 loss 1.8998 dmax 128 A8 0.50 A32 0.37 A128 0.09 0.091s/step
+step  18250 loss 1.8847 dmax 128 A8 0.51 A32 0.33 A128 0.07 0.091s/step
+step  18500 loss 1.8652 dmax 128 A8 0.58 A32 0.39 A128 0.06 0.091s/step
+step  18750 loss 1.8884 dmax 128 A8 0.50 A32 0.40 A128 0.08 0.091s/step
+step  19000 loss 1.8768 dmax 128 A8 0.54 A32 0.38 A128 0.07 0.091s/step
+step  19250 loss 1.8880 dmax 128 A8 0.48 A32 0.40 A128 0.10 0.091s/step
+step  19500 loss 1.8903 dmax 128 A8 0.46 A32 0.37 A128 0.07 0.091s/step
+step  19750 loss 1.8838 dmax 128 A8 0.50 A32 0.38 A128 0.08 0.092s/step
+step  20000 loss 1.8719 dmax 128 A8 0.53 A32 0.39 A128 0.05 0.091s/step
+step  20250 loss 1.8707 dmax 128 A8 0.47 A32 0.39 A128 0.06 0.091s/step
+step  20500 loss 1.8707 dmax 128 A8 0.49 A32 0.41 A128 0.06 0.091s/step
+step  20750 loss 1.8693 dmax 128 A8 0.43 A32 0.39 A128 0.08 0.091s/step
+step  21000 loss 1.8678 dmax 128 A8 0.45 A32 0.33 A128 0.06 0.092s/step
+step  21250 loss 1.8709 dmax 128 A8 0.50 A32 0.37 A128 0.06 0.092s/step
+step  21500 loss 1.8726 dmax 128 A8 0.48 A32 0.39 A128 0.09 0.091s/step
+step  21750 loss 1.8868 dmax 128 A8 0.45 A32 0.37 A128 0.09 0.091s/step
+step  22000 loss 1.8643 dmax 128 A8 0.48 A32 0.36 A128 0.07 0.091s/step
+step  22250 loss 1.8541 dmax 128 A8 0.39 A32 0.32 A128 0.11 0.091s/step
+step  22500 loss 1.8717 dmax 128 A8 0.47 A32 0.39 A128 0.07 0.092s/step
+step  22750 loss 1.8507 dmax 128 A8 0.50 A32 0.34 A128 0.08 0.091s/step
+step  23000 loss 1.8578 dmax 128 A8 0.50 A32 0.42 A128 0.09 0.091s/step
+step  23250 loss 1.8571 dmax 128 A8 0.50 A32 0.40 A128 0.05 0.092s/step
+step  23500 loss 1.8717 dmax 128 A8 0.56 A32 0.41 A128 0.05 0.092s/step
+step  23750 loss 1.8563 dmax 128 A8 0.48 A32 0.40 A128 0.06 0.091s/step
+step  24000 loss 1.8521 dmax 128 A8 0.52 A32 0.40 A128 0.06 0.091s/step
+step  24250 loss 1.8578 dmax 128 A8 0.46 A32 0.38 A128 0.09 0.092s/step
+step  24500 loss 1.8510 dmax 128 A8 0.47 A32 0.36 A128 0.09 0.092s/step
+step  24750 loss 1.8527 dmax 128 A8 0.44 A32 0.39 A128 0.09 0.092s/step
+step  25000 loss 1.8618 dmax 128 A8 0.50 A32 0.38 A128 0.07 0.091s/step
+step  25250 loss 1.8410 dmax 128 A8 0.43 A32 0.41 A128 0.09 0.091s/step
+step  25500 loss 1.8481 dmax 128 A8 0.45 A32 0.41 A128 0.08 0.091s/step
+step  25750 loss 1.8490 dmax 128 A8 0.45 A32 0.39 A128 0.09 0.092s/step
+step  26000 loss 1.8361 dmax 128 A8 0.48 A32 0.41 A128 0.09 0.091s/step
+step  26250 loss 1.8318 dmax 128 A8 0.45 A32 0.38 A128 0.08 0.091s/step
+step  26500 loss 1.8269 dmax 128 A8 0.39 A32 0.39 A128 0.07 0.091s/step
+step  26750 loss 1.8230 dmax 128 A8 0.47 A32 0.41 A128 0.08 0.091s/step
+step  27000 loss 1.8345 dmax 128 A8 0.45 A32 0.37 A128 0.07 0.091s/step
+step  27250 loss 1.8447 dmax 128 A8 0.43 A32 0.40 A128 0.07 0.091s/step
+step  27500 loss 1.8377 dmax 128 A8 0.45 A32 0.37 A128 0.08 0.091s/step
+step  27750 loss 1.8329 dmax 128 A8 0.48 A32 0.37 A128 0.07 0.091s/step
+step  28000 loss 1.8132 dmax 128 A8 0.43 A32 0.39 A128 0.07 0.091s/step
+step  28250 loss 1.8268 dmax 128 A8 0.48 A32 0.40 A128 0.09 0.091s/step
+step  28500 loss 1.8144 dmax 128 A8 0.48 A32 0.49 A128 0.07 0.091s/step
+step  28750 loss 1.8303 dmax 128 A8 0.45 A32 0.42 A128 0.08 0.091s/step
+step  29000 loss 1.8394 dmax 128 A8 0.45 A32 0.38 A128 0.07 0.092s/step
+step  29250 loss 1.8331 dmax 128 A8 0.48 A32 0.40 A128 0.07 0.091s/step
+step  29500 loss 1.8227 dmax 128 A8 0.46 A32 0.41 A128 0.05 0.092s/step
+step  29750 loss 1.8258 dmax 128 A8 0.46 A32 0.41 A128 0.10 0.092s/step
+step  30000 loss 1.8175 dmax 128 A8 0.52 A32 0.37 A128 0.07 0.091s/step
+{
+  "mechanism": "alibi_b2",
+  "seed": 305,
+  "steps": 30000,
+  "lr": 0.0003,
+  "params": 438177,
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "train_seconds": 2833.0336113699996,
+  "gpu": "Tesla T4",
+  "final_A": {
+    "8": 0.471,
+    "16": 0.427,
+    "32": 0.364
+  },
+  "min_short_A": 0.364,
+  "passed_failure_rule": false
+}

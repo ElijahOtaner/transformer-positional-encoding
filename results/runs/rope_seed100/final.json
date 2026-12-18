@@ -1,0 +1,17 @@
+{
+  "mechanism": "rope",
+  "seed": 100,
+  "steps": 2000,
+  "lr": 0.001,
+  "params": 438177,
+  "device": "mps",
+  "torch": "2.14.1",
+  "train_seconds": 161.17039174959064,
+  "final_A": {
+    "8": 0.209,
+    "16": 0.243,
+    "32": 0.265
+  },
+  "min_short_A": 0.209,
+  "passed_failure_rule": false
+}

@@ -1,0 +1,41 @@
+step    250 loss 4.6001 dmax  32 A8 0.01 A32 0.02 A128 0.03 0.081s/step
+step    500 loss 3.5778 dmax  32 A8 0.78 A32 0.48 A128 0.02 0.078s/step
+step    750 loss 1.1722 dmax  32 A8 0.78 A32 0.50 A128 0.02 0.080s/step
+step   1000 loss 0.6835 dmax  32 A8 0.78 A32 0.53 A128 0.02 0.079s/step
+step   1250 loss 0.5757 dmax  32 A8 0.75 A32 0.54 A128 0.02 0.079s/step
+step   1500 loss 0.5266 dmax  32 A8 0.75 A32 0.51 A128 0.02 0.079s/step
+step   1750 loss 0.4881 dmax  32 A8 0.66 A32 0.55 A128 0.03 0.079s/step
+step   2000 loss 0.4797 dmax  32 A8 0.72 A32 0.57 A128 0.02 0.079s/step
+step   2250 loss 0.4608 dmax  32 A8 0.66 A32 0.50 A128 0.02 0.078s/step
+step   2500 loss 0.4380 dmax  32 A8 0.72 A32 0.50 A128 0.02 0.078s/step
+step   2750 loss 0.4410 dmax  32 A8 0.72 A32 0.60 A128 0.02 0.078s/step
+step   3000 loss 0.4211 dmax  32 A8 0.72 A32 0.51 A128 0.02 0.081s/step
+step   3250 loss 0.4131 dmax  32 A8 0.67 A32 0.61 A128 0.02 0.089s/step
+step   3500 loss 0.4135 dmax  32 A8 0.70 A32 0.52 A128 0.03 0.082s/step
+step   3750 loss 0.3986 dmax  32 A8 0.71 A32 0.63 A128 0.02 0.082s/step
+step   4000 loss 0.4047 dmax  32 A8 0.69 A32 0.59 A128 0.02 0.080s/step
+step   4250 loss 0.3872 dmax  32 A8 0.70 A32 0.59 A128 0.02 0.081s/step
+step   4500 loss 0.3869 dmax  32 A8 0.68 A32 0.53 A128 0.03 0.082s/step
+step   4750 loss 0.3821 dmax  32 A8 0.63 A32 0.61 A128 0.04 0.086s/step
+step   5000 loss 0.3765 dmax  32 A8 0.74 A32 0.55 A128 0.02 0.082s/step
+step   5250 loss 0.3671 dmax  32 A8 0.73 A32 0.53 A128 0.04 0.087s/step
+step   5500 loss 0.3545 dmax  32 A8 0.70 A32 0.60 A128 0.02 0.086s/step
+step   5750 loss 0.3423 dmax  32 A8 0.79 A32 0.60 A128 0.02 0.081s/step
+step   6000 loss 0.3151 dmax  32 A8 0.77 A32 0.59 A128 0.02 0.086s/step
+{
+  "mechanism": "rope_alibi1",
+  "seed": 201,
+  "steps": 6000,
+  "lr": 0.0003,
+  "params": 438177,
+  "device": "mps",
+  "torch": "2.14.1",
+  "train_seconds": 500.7190977917053,
+  "final_A": {
+    "8": 0.776,
+    "16": 0.756,
+    "32": 0.585
+  },
+  "min_short_A": 0.585,
+  "passed_failure_rule": false
+}

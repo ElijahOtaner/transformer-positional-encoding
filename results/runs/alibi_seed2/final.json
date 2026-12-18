@@ -1,0 +1,17 @@
+{
+  "mechanism": "alibi",
+  "seed": 2,
+  "steps": 30000,
+  "lr": 0.0003,
+  "params": 438177,
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "train_seconds": 2835.1423754680004,
+  "final_A": {
+    "8": 0.367,
+    "16": 0.402,
+    "32": 0.353
+  },
+  "min_short_A": 0.353,
+  "passed_failure_rule": false
+}

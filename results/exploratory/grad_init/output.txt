@@ -1,0 +1,39 @@
+Table 1. Bias-only p_t / (1/256), per head h1..h4 (slopes 1/4, 1/16, 1/64, 1/256)
+  d in [3,16]  ALiBi:  10.8x   9.4x   3.5x   1.5x
+  d in [3,16]  P2 seed 300:   0.0x   2.1x   1.2x   1.1x
+  d in [3,16]  P2 seed 301:   1.9x   0.5x   0.8x   1.1x
+  d in [3,16]  P2 seed 302:   0.0x   1.2x   1.0x   1.0x
+  d in [3,16]  P2 seed 303:   1.2x   0.5x   1.0x   1.1x
+  d in [3,16]  P2 seed 304:   3.2x   0.1x   0.7x   0.9x
+  d in [3,16]  P2 seed 305:   0.7x   0.2x   1.2x   1.0x
+  d in [3,16]  P2 seed 306:   0.0x   0.1x   0.9x   1.0x
+  d in [3,16]  P2 seed 307:   0.3x   0.7x   1.0x   1.1x
+  d in [3,128]  ALiBi:   1.2x   1.8x   1.7x   1.2x
+  d in [3,128]  P2 seed 300:   1.1x   0.9x   1.0x   1.0x
+  d in [3,128]  P2 seed 301:   1.6x   1.0x   1.0x   1.0x
+  d in [3,128]  P2 seed 302:   1.6x   1.2x   1.0x   1.0x
+  d in [3,128]  P2 seed 303:   0.6x   1.0x   1.0x   1.0x
+  d in [3,128]  P2 seed 304:   0.9x   1.2x   0.9x   1.0x
+  d in [3,128]  P2 seed 305:   1.3x   0.8x   1.2x   1.1x
+  d in [3,128]  P2 seed 306:   0.9x   0.9x   1.0x   1.0x
+  d in [3,128]  P2 seed 307:   1.0x   1.0x   0.9x   1.0x
+
+Table 2. Real gradients at block 2's last row, initialization, mean over seeds 300-307 (h1..h4)
+  alibi
+    signal -dL/ds_t            +6.82e-07 -5.36e-07 -3.88e-09 +3.46e-08
+    p_t                        +4.57e-02 +3.75e-02 +1.39e-02 +5.98e-03
+    factor 2 = signal/p_t      +1.23e-05 -1.39e-05 -3.09e-07 +6.02e-06
+    rms dL/ds_j, other keys    +2.71e-06 +1.65e-06 +8.86e-07 +6.63e-07
+    seeds with signal > 0      7 1 4 4
+  alibi_b1_perm2
+    signal -dL/ds_t            +7.51e-09 -2.72e-08 +1.43e-09 +2.62e-08
+    p_t                        +3.17e-03 +2.53e-03 +3.77e-03 +4.00e-03
+    factor 2 = signal/p_t      +1.29e-05 -1.53e-05 -1.27e-07 +6.25e-06
+    rms dL/ds_j, other keys    +3.01e-06 +1.76e-06 +9.12e-07 +6.72e-07
+    seeds with signal > 0      5 3 4 4
+  alibi_b1
+    signal -dL/ds_t            +4.58e-08 -6.13e-08 -4.05e-10 +2.44e-08
+    p_t                        +3.90e-03 +3.91e-03 +3.90e-03 +3.91e-03
+    factor 2 = signal/p_t      +1.18e-05 -1.54e-05 -2.39e-07 +6.49e-06
+    rms dL/ds_j, other keys    +6.43e-07 +6.49e-07 +6.45e-07 +6.53e-07
+    seeds with signal > 0      6 0 4 4

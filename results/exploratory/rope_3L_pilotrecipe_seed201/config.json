@@ -1,0 +1,18 @@
+{
+  "steps": 4000,
+  "lr": 0.0003,
+  "batch": 64,
+  "warmup": 500,
+  "wd": 0.01,
+  "clip": 1.0,
+  "T": 256,
+  "d_train": 128,
+  "log_every": 250,
+  "val_n": 256,
+  "final_n": 1000,
+  "device": "auto",
+  "out": "results/exploratory/rope_3L_pilotrecipe_seed201",
+  "mechanism": "rope",
+  "seed": 201,
+  "n_layers": 3
+}

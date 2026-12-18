@@ -1,0 +1,32 @@
+== Run checks (B1+P2) ==
+300  gpu=Tesla T4  rows=120  data = B12
+301  gpu=Tesla T4  rows=120  data = B12
+302  gpu=Tesla T4  rows=120  data = B12
+303  gpu=Tesla T4  rows=120  data = B12
+304  gpu=Tesla T4  rows=120  data = B12
+305  gpu=Tesla T4  rows=120  data = B12
+306  gpu=Tesla T4  rows=120  data = B12
+307  gpu=Tesla T4  rows=120  data = B12
+
+== Escape step per seed ==
+seed         B12       B1    B1+P2
+300        10500        -        -
+301         4000        -        -
+302            -        -        -
+303         6000        -        -
+304         6500        -        -
+305         8750        -        -
+306         3000        -        -
+307         3750        -        -
+count        7/8      0/8      0/8
+RMST to 30k B12   :     9062 steps
+RMST to 30k B1    :    30000 steps
+RMST to 30k B1+P2 :    30000 steps
+
+PRIMARY: B12 7/8 vs B1+P2 0/8, Fisher two-sided p = 0.0014
+-> STRUCTURE NEEDED: the scrambled bias does not do what ALiBi's block-2 bias does
+(descriptive) B1+P2 vs B1: 0/8 vs 0/8, p = 1.0000
+
+== Final failure rule, B1+P2 (1,000 test examples, test seed 20,000) ==
+300:F0.29 301:F0.39 302:F0.26 303:F0.32 304:F0.30 305:F0.28 306:F0.32 307:F0.38
+max V(s) over training: 0.57 0.61 0.55 0.52 0.53 0.58 0.57 0.59

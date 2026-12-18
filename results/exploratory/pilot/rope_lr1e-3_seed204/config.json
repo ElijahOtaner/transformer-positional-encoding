@@ -1,0 +1,18 @@
+{
+  "steps": 30000,
+  "lr": 0.001,
+  "batch": 64,
+  "warmup": 500,
+  "wd": 0.01,
+  "clip": 1.0,
+  "T": 256,
+  "d_train": 128,
+  "log_every": 250,
+  "val_n": 256,
+  "final_n": 1000,
+  "device": "auto",
+  "out": "results/exploratory/pilot/rope_lr1e-3_seed204",
+  "mechanism": "rope",
+  "seed": 204,
+  "ckpt_every": 1000
+}

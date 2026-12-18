@@ -1,0 +1,17 @@
+{
+  "mechanism": "alibi_b1",
+  "seed": 210,
+  "steps": 30000,
+  "lr": 0.0003,
+  "params": 438177,
+  "device": "mps",
+  "torch": "2.14.1",
+  "train_seconds": 2253.037078167312,
+  "final_A": {
+    "8": 0.334,
+    "16": 0.336,
+    "32": 0.362
+  },
+  "min_short_A": 0.334,
+  "passed_failure_rule": false
+}

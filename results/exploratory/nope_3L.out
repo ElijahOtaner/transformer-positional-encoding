@@ -1,0 +1,41 @@
+step    250 loss 4.6171 dmax  32 A8 0.01 A32 0.02 A128 0.03 0.117s/step
+step    500 loss 4.1995 dmax  32 A8 0.01 A32 0.02 A128 0.02 0.120s/step
+step    750 loss 4.1793 dmax  32 A8 0.02 A32 0.02 A128 0.01 0.120s/step
+step   1000 loss 4.1734 dmax  32 A8 0.01 A32 0.02 A128 0.03 0.117s/step
+step   1250 loss 4.0164 dmax  32 A8 0.10 A32 0.10 A128 0.14 0.117s/step
+step   1500 loss 2.3607 dmax  32 A8 0.70 A32 0.40 A128 0.04 0.116s/step
+step   1750 loss 1.0968 dmax  32 A8 0.78 A32 0.41 A128 0.03 0.115s/step
+step   2000 loss 0.8355 dmax  32 A8 0.76 A32 0.44 A128 0.02 0.115s/step
+step   2250 loss 0.7442 dmax  32 A8 0.78 A32 0.44 A128 0.02 0.117s/step
+step   2500 loss 0.6934 dmax  32 A8 0.79 A32 0.42 A128 0.02 0.123s/step
+step   2750 loss 0.6803 dmax  32 A8 0.78 A32 0.43 A128 0.03 0.120s/step
+step   3000 loss 0.6475 dmax  32 A8 0.76 A32 0.43 A128 0.02 0.118s/step
+step   3250 loss 0.6469 dmax  32 A8 0.76 A32 0.45 A128 0.02 0.127s/step
+step   3500 loss 0.6260 dmax  32 A8 0.80 A32 0.43 A128 0.03 0.128s/step
+step   3750 loss 0.6058 dmax  32 A8 0.77 A32 0.48 A128 0.03 0.125s/step
+step   4000 loss 0.6157 dmax  32 A8 0.75 A32 0.48 A128 0.04 0.128s/step
+step   4250 loss 0.5960 dmax  32 A8 0.77 A32 0.45 A128 0.02 0.130s/step
+step   4500 loss 0.5936 dmax  32 A8 0.76 A32 0.45 A128 0.02 0.128s/step
+step   4750 loss 0.5671 dmax  32 A8 0.77 A32 0.47 A128 0.04 0.125s/step
+step   5000 loss 0.5767 dmax  32 A8 0.80 A32 0.46 A128 0.05 0.130s/step
+step   5250 loss 0.5804 dmax  32 A8 0.78 A32 0.44 A128 0.05 0.127s/step
+step   5500 loss 0.5539 dmax  32 A8 0.75 A32 0.45 A128 0.04 0.124s/step
+step   5750 loss 0.5568 dmax  32 A8 0.79 A32 0.43 A128 0.02 0.123s/step
+step   6000 loss 0.5568 dmax  32 A8 0.79 A32 0.41 A128 0.03 0.125s/step
+{
+  "mechanism": "nope",
+  "seed": 201,
+  "steps": 6000,
+  "lr": 0.0003,
+  "params": 636449,
+  "device": "mps",
+  "torch": "2.14.1",
+  "train_seconds": 750.883888582699,
+  "final_A": {
+    "8": 0.808,
+    "16": 0.666,
+    "32": 0.4
+  },
+  "min_short_A": 0.4,
+  "passed_failure_rule": false
+}

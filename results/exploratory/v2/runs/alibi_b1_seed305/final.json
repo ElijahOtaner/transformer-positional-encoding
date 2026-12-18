@@ -1,0 +1,18 @@
+{
+  "mechanism": "alibi_b1",
+  "seed": 305,
+  "steps": 30000,
+  "lr": 0.0003,
+  "params": 438177,
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "train_seconds": 2832.2666644660003,
+  "gpu": "Tesla T4",
+  "final_A": {
+    "8": 0.269,
+    "16": 0.335,
+    "32": 0.37
+  },
+  "min_short_A": 0.269,
+  "passed_failure_rule": false
+}

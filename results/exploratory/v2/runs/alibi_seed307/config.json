@@ -1,0 +1,19 @@
+{
+  "steps": 30000,
+  "lr": 0.0003,
+  "batch": 64,
+  "warmup": 500,
+  "wd": 0.01,
+  "clip": 1.0,
+  "T": 256,
+  "d_train": 128,
+  "log_every": 250,
+  "val_n": 256,
+  "final_n": 1000,
+  "device": "cuda",
+  "out": "/content/drive/MyDrive/transformer_v2/runs/alibi_seed307",
+  "mechanism": "alibi",
+  "seed": 307,
+  "ckpt_every": 250,
+  "resume": true
+}

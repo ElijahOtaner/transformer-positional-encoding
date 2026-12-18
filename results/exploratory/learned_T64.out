@@ -1,0 +1,41 @@
+step    250 loss 4.6179 dmax  32 A8 0.01 A32 0.02 A128 nan 0.014s/step
+step    500 loss 3.8699 dmax  32 A8 0.37 A32 0.20 A128 nan 0.013s/step
+step    750 loss 2.2007 dmax  32 A8 0.29 A32 0.30 A128 nan 0.013s/step
+step   1000 loss 1.5596 dmax  32 A8 0.27 A32 0.30 A128 nan 0.013s/step
+step   1250 loss 1.3596 dmax  32 A8 0.36 A32 0.27 A128 nan 0.013s/step
+step   1500 loss 1.2590 dmax  32 A8 0.31 A32 0.24 A128 nan 0.013s/step
+step   1750 loss 1.2100 dmax  32 A8 0.28 A32 0.26 A128 nan 0.013s/step
+step   2000 loss 1.1832 dmax  32 A8 0.20 A32 0.21 A128 nan 0.013s/step
+step   2250 loss 1.1608 dmax  32 A8 0.25 A32 0.28 A128 nan 0.013s/step
+step   2500 loss 1.1381 dmax  32 A8 0.38 A32 0.20 A128 nan 0.013s/step
+step   2750 loss 1.1227 dmax  32 A8 0.29 A32 0.23 A128 nan 0.014s/step
+step   3000 loss 1.1123 dmax  32 A8 0.20 A32 0.27 A128 nan 0.014s/step
+step   3250 loss 1.0947 dmax  32 A8 0.28 A32 0.27 A128 nan 0.013s/step
+step   3500 loss 1.0861 dmax  32 A8 0.25 A32 0.25 A128 nan 0.013s/step
+step   3750 loss 1.0973 dmax  32 A8 0.29 A32 0.38 A128 nan 0.014s/step
+step   4000 loss 1.0725 dmax  32 A8 0.21 A32 0.30 A128 nan 0.013s/step
+step   4250 loss 1.0605 dmax  32 A8 0.28 A32 0.23 A128 nan 0.013s/step
+step   4500 loss 1.0453 dmax  32 A8 0.27 A32 0.13 A128 nan 0.013s/step
+step   4750 loss 1.0541 dmax  32 A8 0.33 A32 0.29 A128 nan 0.013s/step
+step   5000 loss 1.0391 dmax  32 A8 0.21 A32 0.34 A128 nan 0.013s/step
+step   5250 loss 1.0328 dmax  32 A8 0.28 A32 0.20 A128 nan 0.013s/step
+step   5500 loss 1.0218 dmax  32 A8 0.29 A32 0.26 A128 nan 0.013s/step
+step   5750 loss 1.0122 dmax  32 A8 0.29 A32 0.23 A128 nan 0.013s/step
+step   6000 loss 1.0077 dmax  32 A8 0.26 A32 0.28 A128 nan 0.013s/step
+{
+  "mechanism": "learned",
+  "seed": 202,
+  "steps": 6000,
+  "lr": 0.0003,
+  "params": 470945,
+  "device": "mps",
+  "torch": "2.14.1",
+  "train_seconds": 81.49651324981824,
+  "final_A": {
+    "8": 0.28,
+    "16": 0.255,
+    "32": 0.303
+  },
+  "min_short_A": 0.255,
+  "passed_failure_rule": false
+}

@@ -1,0 +1,17 @@
+{
+  "mechanism": "learned",
+  "seed": 2,
+  "steps": 30000,
+  "lr": 0.0003,
+  "params": 470945,
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "train_seconds": 2515.47638202,
+  "final_A": {
+    "8": 0.201,
+    "16": 0.277,
+    "32": 0.19
+  },
+  "min_short_A": 0.19,
+  "passed_failure_rule": false
+}

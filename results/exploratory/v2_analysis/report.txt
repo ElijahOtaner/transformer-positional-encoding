@@ -1,0 +1,86 @@
+== Run checks ==
+B12  300  gpu=Tesla T4  rows=120  
+B12  301  gpu=Tesla T4  rows=120  
+B12  302  gpu=Tesla T4  rows=120  
+B12  303  gpu=Tesla T4  rows=120  
+B12  304  gpu=Tesla T4  rows=120  
+B12  305  gpu=Tesla T4  rows=120  
+B12  306  gpu=Tesla T4  rows=120  
+B12  307  gpu=Tesla T4  rows=120  
+B1   300  gpu=Tesla T4  rows=120  
+B1   301  gpu=Tesla T4  rows=120  
+B1   302  gpu=Tesla T4  rows=120  
+B1   303  gpu=Tesla T4  rows=120  
+B1   304  gpu=Tesla T4  rows=120  
+B1   305  gpu=Tesla T4  rows=120  
+B1   306  gpu=Tesla T4  rows=120  
+B1   307  gpu=Tesla T4  rows=120  
+N    300  gpu=Tesla T4  rows=120  
+N    301  gpu=Tesla T4  rows=120  
+N    302  gpu=Tesla T4  rows=120  
+N    303  gpu=Tesla T4  rows=120  
+N    304  gpu=Tesla T4  rows=120  
+N    305  gpu=Tesla T4  rows=120  
+N    306  gpu=Tesla T4  rows=120  
+N    307  gpu=Tesla T4  rows=120  
+B2   300  gpu=Tesla T4  rows=120  
+B2   301  gpu=Tesla T4  rows=120  
+B2   302  gpu=Tesla T4  rows=120  
+B2   303  gpu=Tesla T4  rows=120  
+B2   304  gpu=Tesla T4  rows=120  
+B2   305  gpu=Tesla T4  rows=120  
+B2   306  gpu=Tesla T4  rows=120  
+B2   307  gpu=Tesla T4  rows=120  
+data checksum mismatches across arms: 0 []
+GPU models: ['Tesla T4']
+
+== Escape (primary outcome) ==
+seed       B12       B1        N       B2
+300     10500        -        -        -
+301      4000        -        -        -
+302         -        -        -        -
+303      6000        -        -        -
+304      6500        -        -        -
+305      8750        -        -        -
+306      3000        -        -        -
+307      3750        -        -        -
+count      7/8      0/8      0/8      0/8
+RMST to 30k B12 :     9062 steps
+RMST to 30k B1  :    30000 steps
+RMST to 30k N   :    30000 steps
+RMST to 30k B2  :    30000 steps
+
+H-v2: B12 7/8 vs B1 0/8, Fisher two-sided p = 0.0014 -> SUPPORTED
+D1 (B2 <= 1/8): 0/8 -> holds
+D2 (N  <= 1/8): 0/8 -> holds
+
+== Final failure rule (1,000 test examples, test seed 20,000) ==
+B12  300:P0.99 301:P1.00 302:F0.34 303:P1.00 304:P0.99 305:P0.98 306:P1.00 307:P1.00
+B1   300:F0.27 301:F0.32 302:F0.60 303:F0.32 304:F0.29 305:F0.27 306:F0.32 307:F0.27
+N    300:F0.31 301:F0.36 302:F0.33 303:F0.31 304:F0.34 305:F0.33 306:F0.34 307:F0.28
+B2   300:F0.36 301:F0.33 302:F0.36 303:F0.35 304:F0.36 305:F0.36 306:F0.32 307:F0.33
+max V(s) over training (validation): 
+B12  1.00 1.00 0.54 1.00 0.99 0.99 1.00 1.00
+B1   0.57 0.57 0.62 0.51 0.55 0.56 0.58 0.55
+N    0.46 0.46 0.45 0.46 0.44 0.47 0.46 0.42
+B2   0.52 0.50 0.52 0.50 0.49 0.50 0.55 0.50
+
+== Tag probe (D3-D5): series available for 32/32 runs ==
+B12  300  s_esc=10500  final tau=0.973  s_tag=9500  lead s_esc-s_tag=1000
+B12  301  s_esc=4000  final tau=0.982  s_tag=3000  lead s_esc-s_tag=1000
+B12  303  s_esc=6000  final tau=0.988  s_tag=4750  lead s_esc-s_tag=1250
+B12  304  s_esc=6500  final tau=0.952  s_tag=6750  lead s_esc-s_tag=-250
+B12  305  s_esc=8750  final tau=0.918  s_tag=8500  lead s_esc-s_tag=250
+B12  306  s_esc=3000  final tau=0.989  s_tag=2250  lead s_esc-s_tag=750
+B12  307  s_esc=3750  final tau=0.982  s_tag=1750  lead s_esc-s_tag=2000
+D3 (every escaper final tau >= 0.80): 7/7 -> holds
+D4 (majority |lead| <= 1000): 5/7 -> holds
+D5 (B1: checkpoints with tau >= 0.6, escape status):
+  B1 300: 6/120 checkpoints, escaped=False
+  B1 301: 5/120 checkpoints, escaped=False
+  B1 302: 13/120 checkpoints, escaped=False
+  B1 303: 54/120 checkpoints, escaped=False
+  B1 304: 37/120 checkpoints, escaped=False
+  B1 305: 6/120 checkpoints, escaped=False
+  B1 306: 5/120 checkpoints, escaped=False
+  B1 307: 5/120 checkpoints, escaped=False

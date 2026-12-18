@@ -1,0 +1,14 @@
+# Shared by all four mechanisms. Only --mechanism and --seed differ between runs.
+steps: 30000      # S is fixed at 30000 for all mechanisms
+lr: 0.0003        # peak lr: chosen by the shared lr pilot (max-min rule)
+batch: 64
+warmup: 500       # linear warmup, then constant
+wd: 0.01          # AdamW weight decay, applied to every parameter
+clip: 1.0         # gradient-norm clip
+T: 256            # training sequence length
+d_train: 128      # curriculum ends here
+log_every: 250    # validation + log row every this many steps
+val_n: 256        # examples per validation cell
+final_n: 1000     # examples per cell in the final failure-rule evaluation
+device: auto      # mps if available, else cpu
+out: null         # default: results/runs/<mechanism>_seed<k>

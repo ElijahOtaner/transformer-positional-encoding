@@ -1,0 +1,17 @@
+{
+  "mechanism": "nope",
+  "seed": 201,
+  "steps": 4000,
+  "lr": 0.0003,
+  "params": 636449,
+  "device": "mps",
+  "torch": "2.14.1",
+  "train_seconds": 458.6229305411689,
+  "final_A": {
+    "8": 0.437,
+    "16": 0.425,
+    "32": 0.31
+  },
+  "min_short_A": 0.31,
+  "passed_failure_rule": false
+}

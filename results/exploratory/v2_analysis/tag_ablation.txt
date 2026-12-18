@@ -1,0 +1,8 @@
+EXPLORATORY tag-subspace swap patching. Each cell: accuracy on v / swap rate (answers v2).
+alibi_seed300  n=1000  clean 0.994/0.001  full 0.005/0.974  tag_r4 0.519/0.043  rand_r4 0.977/0.001  tag_r8 0.156/0.225  rand_r8 0.929/0.002  tag_r16 0.110/0.291  rand_r16 0.766/0.005  tag_r32 0.076/0.366  rand_r32 0.553/0.010
+alibi_seed301  n=1000  clean 0.999/0.000  full 0.005/0.987  tag_r4 0.271/0.034  rand_r4 0.972/0.001  tag_r8 0.263/0.037  rand_r8 0.892/0.003  tag_r16 0.238/0.047  rand_r16 0.699/0.008  tag_r32 0.176/0.090  rand_r32 0.402/0.018
+alibi_seed303  n=1000  clean 0.998/0.001  full 0.004/0.985  tag_r4 0.317/0.128  rand_r4 0.995/0.001  tag_r8 0.079/0.344  rand_r8 0.981/0.002  tag_r16 0.064/0.370  rand_r16 0.900/0.004  tag_r32 0.055/0.416  rand_r32 0.618/0.016
+alibi_seed304  n=1000  clean 0.997/0.000  full 0.221/0.769  tag_r4 0.782/0.024  rand_r4 0.993/0.000  tag_r8 0.668/0.070  rand_r8 0.980/0.000  tag_r16 0.645/0.092  rand_r16 0.925/0.001  tag_r32 0.613/0.132  rand_r32 0.817/0.003
+alibi_seed305  n=1000  clean 0.989/0.001  full 0.615/0.361  tag_r4 0.986/0.001  rand_r4 0.980/0.001  tag_r8 0.937/0.006  rand_r8 0.965/0.002  tag_r16 0.930/0.006  rand_r16 0.949/0.003  tag_r32 0.920/0.008  rand_r32 0.931/0.005
+alibi_seed306  n=1000  clean 0.999/0.001  full 0.005/0.987  tag_r4 0.156/0.094  rand_r4 0.985/0.001  tag_r8 0.126/0.117  rand_r8 0.933/0.003  tag_r16 0.098/0.147  rand_r16 0.785/0.007  tag_r32 0.067/0.194  rand_r32 0.471/0.017
+alibi_seed307  n=1000  clean 0.995/0.003  full 0.005/0.980  tag_r4 0.384/0.021  rand_r4 0.965/0.003  tag_r8 0.329/0.024  rand_r8 0.903/0.004  tag_r16 0.294/0.029  rand_r16 0.700/0.006  tag_r32 0.235/0.054  rand_r32 0.447/0.012

@@ -1,0 +1,10 @@
+EXPLORATORY check, not preregistered (2026-11-07). Tag probe (scripts/tag_probe.py, unchanged) on UNTRAINED
+models, torch.manual_seed(300), TinyLM(arm, n_layers=2), T=256:
+  alibi     input 0.015  block1 0.802
+  alibi_b1  input 0.015  block1 0.802
+  nope      input 0.015  block1 0.085
+  alibi_b2  input 0.015  block1 0.085
+Reason: every run with a block-1 bias showed tau ~0.80 at step 250. At initialization the ALiBi recency bias
+alone mixes the previous token into the block-1 output, so tau ~0.80 needs no learning. Consequence: the 0.80
+threshold (D3, D4, s_tag) equals the untrained value, and early B1 checkpoints with tau >= 0.6 (D5) are the
+initial bias-provided tag decaying, not a tag built by training.

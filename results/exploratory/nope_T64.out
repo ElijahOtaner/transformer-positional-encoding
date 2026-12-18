@@ -1,0 +1,41 @@
+step    250 loss 4.6034 dmax  32 A8 0.00 A32 0.03 A128 nan 0.013s/step
+step    500 loss 4.1280 dmax  32 A8 0.14 A32 0.09 A128 nan 0.013s/step
+step    750 loss 2.9596 dmax  32 A8 0.31 A32 0.13 A128 nan 0.013s/step
+step   1000 loss 2.1061 dmax  32 A8 0.37 A32 0.09 A128 nan 0.013s/step
+step   1250 loss 1.7726 dmax  32 A8 0.38 A32 0.11 A128 nan 0.013s/step
+step   1500 loss 1.6237 dmax  32 A8 0.39 A32 0.10 A128 nan 0.013s/step
+step   1750 loss 1.5576 dmax  32 A8 0.36 A32 0.09 A128 nan 0.013s/step
+step   2000 loss 1.5063 dmax  32 A8 0.38 A32 0.10 A128 nan 0.013s/step
+step   2250 loss 1.4726 dmax  32 A8 0.37 A32 0.12 A128 nan 0.014s/step
+step   2500 loss 1.4508 dmax  32 A8 0.32 A32 0.10 A128 nan 0.014s/step
+step   2750 loss 1.4100 dmax  32 A8 0.32 A32 0.13 A128 nan 0.013s/step
+step   3000 loss 1.4167 dmax  32 A8 0.33 A32 0.11 A128 nan 0.013s/step
+step   3250 loss 1.3938 dmax  32 A8 0.34 A32 0.12 A128 nan 0.013s/step
+step   3500 loss 1.3687 dmax  32 A8 0.38 A32 0.10 A128 nan 0.013s/step
+step   3750 loss 1.3677 dmax  32 A8 0.31 A32 0.13 A128 nan 0.014s/step
+step   4000 loss 1.3362 dmax  32 A8 0.32 A32 0.11 A128 nan 0.014s/step
+step   4250 loss 1.3236 dmax  32 A8 0.41 A32 0.12 A128 nan 0.013s/step
+step   4500 loss 1.3063 dmax  32 A8 0.35 A32 0.09 A128 nan 0.013s/step
+step   4750 loss 1.3131 dmax  32 A8 0.38 A32 0.10 A128 nan 0.013s/step
+step   5000 loss 1.2919 dmax  32 A8 0.36 A32 0.11 A128 nan 0.013s/step
+step   5250 loss 1.2816 dmax  32 A8 0.39 A32 0.09 A128 nan 0.013s/step
+step   5500 loss 1.2741 dmax  32 A8 0.36 A32 0.09 A128 nan 0.013s/step
+step   5750 loss 1.2555 dmax  32 A8 0.35 A32 0.09 A128 nan 0.013s/step
+step   6000 loss 1.2573 dmax  32 A8 0.37 A32 0.11 A128 nan 0.013s/step
+{
+  "mechanism": "nope",
+  "seed": 202,
+  "steps": 6000,
+  "lr": 0.0003,
+  "params": 438177,
+  "device": "mps",
+  "torch": "2.14.1",
+  "train_seconds": 80.13813262525946,
+  "final_A": {
+    "8": 0.396,
+    "16": 0.274,
+    "32": 0.109
+  },
+  "min_short_A": 0.109,
+  "passed_failure_rule": false
+}

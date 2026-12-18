@@ -1,0 +1,33 @@
+step    250 loss 4.5982 dmax  39 A8 0.02 A32 0.02 A128 0.01 0.070s/step
+step    500 loss 3.9898 dmax  63 A8 0.62 A32 0.37 A128 0.02 0.067s/step
+step    750 loss 2.9056 dmax  86 A8 0.64 A32 0.46 A128 0.03 0.068s/step
+step   1000 loss 2.5765 dmax 109 A8 0.56 A32 0.49 A128 0.04 0.068s/step
+step   1250 loss 2.5632 dmax 128 A8 0.45 A32 0.45 A128 0.07 0.068s/step
+step   1500 loss 2.4702 dmax 128 A8 0.43 A32 0.45 A128 0.04 0.068s/step
+step   1750 loss 2.3810 dmax 128 A8 0.38 A32 0.47 A128 0.05 0.067s/step
+step   2000 loss 2.2974 dmax 128 A8 0.36 A32 0.39 A128 0.05 0.068s/step
+step   2250 loss 2.2497 dmax 128 A8 0.39 A32 0.50 A128 0.08 0.070s/step
+step   2500 loss 2.2334 dmax 128 A8 0.38 A32 0.43 A128 0.05 0.071s/step
+step   2750 loss 2.1956 dmax 128 A8 0.29 A32 0.43 A128 0.08 0.067s/step
+step   3000 loss 2.1596 dmax 128 A8 0.31 A32 0.46 A128 0.05 0.068s/step
+step   3250 loss 2.1588 dmax 128 A8 0.31 A32 0.44 A128 0.07 0.068s/step
+step   3500 loss 2.1248 dmax 128 A8 0.32 A32 0.45 A128 0.07 0.067s/step
+step   3750 loss 2.0935 dmax 128 A8 0.27 A32 0.41 A128 0.06 0.068s/step
+step   4000 loss 2.0780 dmax 128 A8 0.32 A32 0.40 A128 0.07 0.067s/step
+{
+  "mechanism": "alibi",
+  "seed": 201,
+  "steps": 4000,
+  "lr": 0.0003,
+  "params": 438177,
+  "device": "mps",
+  "torch": "2.14.1",
+  "train_seconds": 279.80787791637704,
+  "final_A": {
+    "8": 0.326,
+    "16": 0.374,
+    "32": 0.39
+  },
+  "min_short_A": 0.326,
+  "passed_failure_rule": false
+}

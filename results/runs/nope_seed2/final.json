@@ -1,0 +1,17 @@
+{
+  "mechanism": "nope",
+  "seed": 2,
+  "steps": 30000,
+  "lr": 0.0003,
+  "params": 438177,
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "train_seconds": 2516.4751971909996,
+  "final_A": {
+    "8": 0.366,
+    "16": 0.378,
+    "32": 0.313
+  },
+  "min_short_A": 0.313,
+  "passed_failure_rule": false
+}

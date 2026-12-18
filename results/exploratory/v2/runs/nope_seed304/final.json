@@ -1,0 +1,18 @@
+{
+  "mechanism": "nope",
+  "seed": 304,
+  "steps": 30000,
+  "lr": 0.0003,
+  "params": 438177,
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "train_seconds": 2579.4322563470014,
+  "gpu": "Tesla T4",
+  "final_A": {
+    "8": 0.361,
+    "16": 0.383,
+    "32": 0.345
+  },
+  "min_short_A": 0.345,
+  "passed_failure_rule": false
+}
