@@ -1,4 +1,4 @@
-"""v3 (EXPLORATORY): ALiBi in block 1, a same-size bias with scrambled distances in block 2 (`alibi_b1_perm2`)."""
+"""Experiment 3:  ALiBi in block 1, a same-size bias with scrambled distances in block 2 (`alibi_b1_perm2`)."""
 import csv
 import json
 
