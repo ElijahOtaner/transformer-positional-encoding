@@ -5,10 +5,10 @@ import json
 import pytest
 import torch
 
-from scripts.v3_analysis import fisher, verdict, load, report
-from scripts.v3_init_check import build, same_init, recent_share, zero_bias_distance, last_row_entropy
-from scripts.v3_runner import ARM, batches
-from scripts.v2_runner import SEEDS, run_dir
+from scripts.experiment3_analysis import fisher, verdict, load, report
+from scripts.experiment3_init_check import build, same_init, recent_share, zero_bias_distance, last_row_entropy
+from scripts.experiment3_runner import ARM, batches
+from scripts.experiment2_runner import SEEDS, run_dir
 from src.attention import alibi_bias, permuted_bias
 from src.model import TinyLM, PERM_SEED_OFFSET
 from src.train import run

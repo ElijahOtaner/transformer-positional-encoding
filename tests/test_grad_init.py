@@ -2,7 +2,7 @@
 import torch
 
 from scripts.grad_init import bias_only_pt, block2_score_grads, T
-from scripts.v3_init_check import build
+from scripts.experiment3_init_check import build
 from src.data import sample_batch
 
 

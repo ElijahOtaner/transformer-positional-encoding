@@ -1,6 +1,6 @@
 import json
 
-from scripts.v2_runner import escaped, batches, stop_now, command, run_dir, ARMS, SEEDS
+from scripts.experiment2_runner import escaped, batches, stop_now, command, run_dir, ARMS, SEEDS
 
 
 def _log(path, vals):

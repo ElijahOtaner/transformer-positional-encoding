@@ -1,6 +1,6 @@
 """Run the v2 factorial (prereg-v2 + amendment 1): 4 arms x seeds 300-307, up to 3 runs at a time.
 
-    python3 -m scripts.v2_runner OUT_ROOT [--parallel 3] [--device cuda]
+    python3 -m scripts.experiment2_runner OUT_ROOT [--parallel 3] [--device cuda]
 
 Safe to re-run after a disconnect: finished runs are skipped, unfinished runs resume from state.pt.
 Order (section 5): the ALiBi calibration arm first, then block-1-only, plain NoPE, block-2-only.

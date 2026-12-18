@@ -1,6 +1,6 @@
 """v3 analysis (docs/preregistration-v3.md sections 4-6). Read-only on the run folders.
 
-    python3 -m scripts.v3_analysis V3_ROOT V2_ROOT [--out results/exploratory/v3_analysis]
+    python3 -m scripts.experiment3_analysis V3_ROOT V2_ROOT [--out results/exploratory/v3_analysis]
 
 V3_ROOT holds alibi_b1_perm2_seedS/; V2_ROOT holds the v2 alibi_seedS/ (B12) and alibi_b1_seedS/ (B1) folders.
 """
@@ -11,9 +11,9 @@ from pathlib import Path
 
 from scipy.stats import fisher_exact
 
-from scripts.v2_analysis import rmst, V, S_MAX
-from scripts.v2_runner import SEEDS, escaped, run_dir
-from scripts.v3_runner import ARM
+from scripts.experiment2_analysis import rmst, V, S_MAX
+from scripts.experiment2_runner import SEEDS, escaped, run_dir
+from scripts.experiment3_runner import ARM
 
 ARMS = {"B12": "alibi", "B1": "alibi_b1", "B1+P2": ARM}
 

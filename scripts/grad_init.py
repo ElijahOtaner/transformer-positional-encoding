@@ -20,7 +20,7 @@ import torch.nn.functional as F
 
 from src.attention import alibi_slopes
 from src.data import sample_batch
-from scripts.v3_init_check import build, SEEDS
+from scripts.experiment3_init_check import build, SEEDS
 
 T = 256
 ARMS = ("alibi", "alibi_b1_perm2", "alibi_b1")

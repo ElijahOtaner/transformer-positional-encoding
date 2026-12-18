@@ -2,9 +2,9 @@ import json
 
 import pytest
 
-from scripts.v2_analysis import (primary_test, kaplan_meier, rmst, tag_rebuild_step, read_tag_series,
+from scripts.experiment2_analysis import (primary_test, kaplan_meier, rmst, tag_rebuild_step, read_tag_series,
                                  checksum_mismatches, load, report)
-from scripts.v2_runner import ARMS, SEEDS, run_dir
+from scripts.experiment2_runner import ARMS, SEEDS, run_dir
 
 
 @pytest.mark.parametrize("e12,e1,p", [(6, 1, 0.041), (7, 1, 0.010), (6, 2, 0.132), (4, 0, 0.077)])

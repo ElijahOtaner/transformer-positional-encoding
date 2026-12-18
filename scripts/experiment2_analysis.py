@@ -1,6 +1,6 @@
 """v2 analysis (prereg-v2 sections 4 and 6). Read-only on the run folders.
 
-    python3 -m scripts.v2_analysis RUNS_ROOT [--out results/exploratory/v2_analysis]
+    python3 -m scripts.experiment2_analysis RUNS_ROOT [--out results/exploratory/v2_analysis]
 
 RUNS_ROOT holds ARM_seedS/ folders with log.csv and final.json. Tag series (D3-D5) are read from
 ARM_seedS/tag_series.txt, the output of `python3 -m scripts.tag_probe RUN --series`, when present.
@@ -12,7 +12,7 @@ from pathlib import Path
 
 from scipy.stats import fisher_exact
 
-from scripts.v2_runner import ARMS, SEEDS, FAIL_D, escaped, run_dir
+from scripts.experiment2_runner import ARMS, SEEDS, FAIL_D, escaped, run_dir
 
 S_MAX = 30_000
 LABEL = {"alibi": "B12", "alibi_b1": "B1", "nope": "N", "alibi_b2": "B2"}

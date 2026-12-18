@@ -1,6 +1,6 @@
 """Run Experiment 3 (docs/preregistration-v3.md): arm B1+P2 (`alibi_b1_perm2`), seeds 300-307, up to 3 at a time.
 
-    python3 -m scripts.v3_runner OUT_ROOT [--parallel 3] [--device cuda]
+    python3 -m scripts.experiment3_runner OUT_ROOT [--parallel 3] [--device cuda]
 
 Same command per run as Experiment 2 (src.train, --ckpt_every 250 --resume), so the recipe is v2's.
 Safe to re-run after a disconnect: finished runs are skipped, unfinished runs resume from state.pt.
@@ -10,7 +10,7 @@ import argparse
 import subprocess
 from pathlib import Path
 
-from scripts.v2_runner import SEEDS, command, escaped, finished, run_dir
+from scripts.experiment2_runner import SEEDS, command, escaped, finished, run_dir
 
 ARM = "alibi_b1_perm2"
 

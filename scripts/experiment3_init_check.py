@@ -1,6 +1,6 @@
 """Experiment 3 manipulation check at initialization (no training, read-only).
 
-    python3 -m scripts.v3_init_check [--out results/exploratory/v3_analysis/init_check.txt]
+    python3 -m scripts.experiment3_init_check [--out results/exploratory/v3_analysis/init_check.txt]
 
 For each seed 300-307, B12 (`alibi`) and B1+P2 (`alibi_b1_perm2`) are built exactly as train.py builds them:
   1. identical initial weights (else the pairing with experiment 2 is broken);

@@ -122,7 +122,7 @@ for ax, m in zip(axes, ("learned", "rope", "alibi", "nope")):
         ax.plot([int(x["step"]) for x in r], [V(x) for x in r], ls, color=C[m], lw=1, label=f"seed {s}")
     ax.axhline(0.9, color="k", lw=0.5); ax.set_title(m); ax.set_xlabel("step")
 axes[0].set_ylabel("validation V(s) = min A(8,16,32)"); axes[0].legend(fontsize=7)
-save(fig, "f06_v1_curves.png")
+save(fig, "f06_experiment1_curves.png")
 
 # ---------- F16 curriculum ----------
 from src.data import curriculum_dmax
@@ -171,7 +171,7 @@ save(fig, "f09_probe.png")
 # ---------- F10 ALiBi vs P2 bias ----------
 import torch
 from src.attention import alibi_slopes
-from scripts.v3_init_check import build
+from scripts.experiment3_init_check import build
 m = alibi_slopes(4); perm = build("alibi_b1_perm2", 300).perm
 fig, axes = plt.subplots(1, 2, figsize=(9, 2.6), sharey=True)
 dist = np.arange(256)
@@ -188,7 +188,7 @@ def arm_rows(lab, s):
     if lab == "B1+P2": return rows(f"results/exploratory/v3/runs/alibi_b1_perm2_seed{s}/log.csv")
     mech = {"B12": "alibi", "B1": "alibi_b1", "N": "nope", "B2": "alibi_b2"}[lab]
     return rows(f"results/exploratory/v2/runs/{mech}_seed{s}/log.csv")
-from scripts.v2_analysis import kaplan_meier
+from scripts.experiment2_analysis import kaplan_meier
 fig, ax = plt.subplots(figsize=(6, 3.4))
 for k, lab in enumerate(("B12", "B1", "N", "B2", "B1+P2")):
     c = kaplan_meier([escaped(arm_rows(lab, s)) for s in SEEDS])
