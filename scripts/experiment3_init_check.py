@@ -1,9 +1,9 @@
-"""v3 manipulation check at initialization (no training, read-only). Preregistered in docs/preregistration-v3.md.
+"""Experiment 3 manipulation check at initialization (no training, read-only).
 
     python3 -m scripts.v3_init_check [--out results/exploratory/v3_analysis/init_check.txt]
 
 For each seed 300-307, B12 (`alibi`) and B1+P2 (`alibi_b1_perm2`) are built exactly as train.py builds them:
-  1. identical initial weights (else the pairing with v2 is broken);
+  1. identical initial weights (else the pairing with experiment 2 is broken);
   2. block-2 attention entropy at the last row (the only row that reaches the loss), per head, mean over
      256 sequences (n = 8, d = 32, length 256, sequence seed 80,000), for both models;
   3. bias only (no content scores): share of softmax(last-row bias) on the 16 most recent keys, and
