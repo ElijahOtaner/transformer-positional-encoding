@@ -14,35 +14,26 @@ This project asks how positional encoding shapes what a 2-layer decoder-only tra
 
 I anticipated the Experiment 3 result via a gradient analysis at initialization (`scripts/grad_init.py`). This analysis pointed to recency, and it is only a candidate explanation of why the recency effect of the ALiBi bias matters.
 
-## Preregistrations
+## Contributions
 
-| document | frozen | what it fixes |
-|---|---|---|
-| [`docs/preregistration.md`](docs/preregistration.md) | 2026-10-30 | v1: task, model, recipe, failure rule |
-| [`docs/preregistration-v1-amendment-1.md`](docs/preregistration-v1-amendment-1.md) | 2026-11-08 | v1: finishing 6 runs on a Colab GPU |
-| [`docs/preregistration-v2.md`](docs/preregistration-v2.md) | 2026-11-04 | v2: 2×2 design, escape rule, Fisher test |
-| [`docs/preregistration-v2-amendment-1.md`](docs/preregistration-v2-amendment-1.md) | 2026-11-04 | v2: runs on a Colab GPU, resumable training |
-| [`docs/tag-ablation-plan.md`](docs/tag-ablation-plan.md) | 2026-11-07 | swap-patching plan and predictions |
-| [`docs/preregistration-v3.md`](docs/preregistration-v3.md) | 2026-11-10 | v3: permuted-bias control and verdict table |
+- A factorial control showing that, on a NoPE base, escape needs the ALiBi bias in both layers (Experiment 2).
+- A permuted-bias control showing that the block-2 effect comes from the bias's recency ordering, not its values (Experiment 3).
+- An activation-patching test of the hypothesised retrieval circuit, and a gradient analysis at initialization that predicted Experiment 3's outcome before it was known.
 
-Each document was committed and tagged in the original (private) development repository before any run it covers. This repository is a clean copy of the finished project, without that history.
-
-## Relation to prior work
-
-The v1 findings largely replicate published work. ALiBi's advantage matches Press et al. (2022), who did not test learned absolute embeddings. NoPE learning without positional encoding matches Kazemnejad et al. (2023), whose absolute baseline appears to be sinusoidal. The contribution here is the controls: the 2×2 ablation, the patching tests and the permuted-bias control.
+The two-step circuit studied here is the induction-head mechanism (Elhage et al., 2021; Olsson et al., 2022). The contribution is the controls, not the circuit.
 
 ## Scope
 
-A 2-layer model on one synthetic task, with 3 seeds per mechanism in v1 and 8 per arm in v2 and v3. Nothing here is shown to hold for larger models or natural language.
+A 2-layer transformer on one synthetic task, with 3 seeds per mechanism in Experiment 1 and 8 per arm in Experiments 2 and 3. Nothing here is shown to hold for larger models or natural language.
 
 ## Layout
 
 | folder | contents |
 |---|---|
 | `src/` | model, attention (RoPE and ALiBi written by hand), data, training, evaluation |
-| `scripts/` | v2/v3 runners and analyses, attention probe, tag probe, swap patching, gradient analysis |
+| `scripts/` | scripts that launch all runs of Experiment 2 and 3 (`v2_runner.py`, `v3_runner.py`), and the analyses: attention probe, linear probe, swap patching, gradient analysis |
 | `tests/` | unit tests (pytest) |
-| `configs/` | the v1 training recipe |
+| `configs/` | the training recipe for Experiment 1 |
 | `notebooks/` | Colab notebooks used for the GPU runs |
 | `results/` | logs, metrics and analysis outputs. Model checkpoints (`*.pt`) are not included. |
 | `report/` | report PDF, figures and the scripts that draw them |
