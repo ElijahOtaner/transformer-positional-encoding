@@ -1,8 +1,8 @@
-"""Run v3 (docs/preregistration-v3.md): arm B1+P2 (`alibi_b1_perm2`), seeds 300-307, up to 3 at a time.
+"""Run Experiment 3 (docs/preregistration-v3.md): arm B1+P2 (`alibi_b1_perm2`), seeds 300-307, up to 3 at a time.
 
     python3 -m scripts.v3_runner OUT_ROOT [--parallel 3] [--device cuda]
 
-Same command per run as v2 (src.train, --ckpt_every 250 --resume), so the recipe is v2's.
+Same command per run as Experiment 2 (src.train, --ckpt_every 250 --resume), so the recipe is v2's.
 Safe to re-run after a disconnect: finished runs are skipped, unfinished runs resume from state.pt.
 No early stop: all 8 runs are run whatever their result.
 """
