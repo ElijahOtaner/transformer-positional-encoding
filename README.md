@@ -47,7 +47,7 @@ A 2-layer transformer on one synthetic task, with 3 seeds per mechanism in Exper
 | folder | contents |
 |---|---|
 | `src/` | model, attention (RoPE and ALiBi written by hand), data, training, evaluation |
-| `scripts/` | scripts that launch all runs of Experiment 2 and 3 (`v2_runner.py`, `v3_runner.py`), and the analyses: attention probe, linear probe, swap patching, gradient analysis |
+| `scripts/` | scripts that launch all runs of Experiment 2 and 3 (`experiment2_runner.py`, `experiment3_runner.py`), and the analyses: attention probe, linear probe, swap patching, gradient analysis |
 | `tests/` | unit tests (pytest) |
 | `configs/` | the training recipe for Experiment 1 |
 | `notebooks/` | Colab notebooks used for the GPU runs |
