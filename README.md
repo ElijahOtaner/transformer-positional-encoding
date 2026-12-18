@@ -61,7 +61,10 @@ Python 3 with the packages in `requirements.txt`. Run from the repository root:
 ```bash
 pip install -r requirements.txt
 python3 -m pytest -q
-python3 -m src.train --mechanism alibi --seed 0 --out results/runs/alibi_seed0
+# quick check (a few seconds): 20 training steps
+python3 -m src.train --mechanism alibi --seed 0 --steps 20 --out results/my_runs/alibi_test
+# full Experiment 1 recipe (30,000 steps; hours on a laptop)
+python3 -m src.train --mechanism alibi --seed 0 --out results/my_runs/alibi_seed0
 ```
 
 Training ran on an Apple M4 (`mps`, fp32) and on a Colab GPU. Runs on `mps` are not bit-for-bit reproducible.
